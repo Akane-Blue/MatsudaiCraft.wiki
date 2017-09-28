@@ -1,8 +1,10 @@
 ## 目次
 
-> 1. このサーバーについて
-> 2. サーバーのルール
-> 3. プラグインについて
+> [1. このサーバーについて](https://github.com/Akane-Blue/MatsudaiCraft/wiki#1-%E3%81%93%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+>  
+> [2. サーバーのルール](https://github.com/Akane-Blue/MatsudaiCraft/wiki#2-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%AB)
+>  
+> [3. プラグインについて](https://github.com/Akane-Blue/MatsudaiCraft/wiki#3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 
 ## 1. このサーバーについて
