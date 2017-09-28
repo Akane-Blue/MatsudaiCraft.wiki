@@ -20,6 +20,7 @@
 
 Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mstdn.maud.io/tags/matsudaicraft) をご利用ください。
 
+~~Twitterは知らん~~
 
 ## 2. サーバーのルール
 
