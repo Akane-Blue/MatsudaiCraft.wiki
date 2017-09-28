@@ -13,6 +13,9 @@
 
 サーバーアドレスは `tachikawa.maud.io` ですが、新たに参加したい場合は [ほた](https://mstdn.maud.io/@hota) にホワイトリストに登録してもらってください。
 
+> ![](https://lindwurm.neocities.org/img/craft/wiki/2017-09-29_02.43.56.png)  
+> 一部のレシピなどでサーバーリソースパックを使用しているので、有効にしておくのがおすすめです。
+
 また、プラグインやシステム関係では [coelacanth0715](https://mstdn.maud.io/@coelacanth0715) (シーラカンスと読みます) がサポートしていますので、何かあれば ほた か coelacanth までどうぞ。
 
 Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mstdn.maud.io/tags/matsudaicraft) をご利用ください。
