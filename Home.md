@@ -75,6 +75,8 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 
 ### KMP-MinecraftAssistants
 
+> http://forum.minecraftuser.jp/viewtopic.php?f=38&t=18970
+
 様々な便利機能を追加するプラグイン。
 
 `Shift` キーを押しながら
