@@ -77,15 +77,27 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 
 様々な便利機能を追加するプラグイン。
 
-シフト中に木を伐採すると一括で木を伐採、シフト中に鉱石を採掘すると一括で鉱物を採掘、シフト中にチェストを開けるとチェスト内の整理ができます。
+`Shift` キーを押しながら
+
+- **斧** で木を伐採すると一括で木を伐採
+- **ツルハシ** で鉱石を採掘すると一括で鉱物を採掘
+- **素手** でチェストを開けるとチェスト内の整理
+
+ができます。
 
 ### Lift
+
+> https://dev.bukkit.org/projects/lift
 
 エレベーターを作成できるようになるプラグイン。
 
 詳しい作り方は初期スポーン地点のエレベーターを参照してください。
 
+![](https://cdn.discordapp.com/attachments/282182205785112578/362969138626428928/2017-09-28_23.29.45.png)
+
 ### Stargate
+
+> https://dev.bukkit.org/projects/stargate
 
 各地を行き来できるゲートを追加するプラグイン。
 
@@ -94,6 +106,9 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 ゲートを新たに設置してほしい方は管理人まで。
 
 ### DynMap
+
+> https://dev.bukkit.org/projects/dynmap  
+> https://github.com/webbukkit/dynmap/wiki
 
 PCやスマートフォン上でサーバーの地図が見られます。
 
@@ -105,7 +120,9 @@ PCやスマートフォン上でサーバーの地図が見られます。
 
 無関係なIPからの書き込みではIPアドレスを表示せず、プレイヤー名部分は `web-01` 等の表示になりました。
 
-### Image on map
+### ImageOnMap
+
+> https://dev.bukkit.org/projects/imageonmap
 
 ```
 /tomap <画像のURL>
@@ -149,7 +166,9 @@ PCやスマートフォン上でサーバーの地図が見られます。
 
 画像のアップロード先には [Gyazo](https://gyazo.com/ja) や [Imgur](https://imgur.com/) 、あとは Mastodon に一度投稿するなどがあります。
 
-### nickname
+### NickNames
+
+> https://dev.bukkit.org/projects/nicknames
 
 ```
 /nick <ニックネーム>
