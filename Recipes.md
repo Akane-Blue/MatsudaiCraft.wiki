@@ -1,0 +1,21 @@
+## カスタムレシピ
+
+`RecipeManager` プラグインを導入しており、以下のカスタムレシピが利用可能です。
+
+### スライムボール
+
+![](https://cdn.discordapp.com/attachments/282182205785112578/362968538350354432/2017-09-27_18.31.39.png)
+
+### サドル
+
+![](https://cdn.discordapp.com/attachments/282182205785112578/362968556809486336/2017-09-27_18.29.03.png)
+
+### 名札
+
+![](https://cdn.discordapp.com/attachments/282182205785112578/362968557610467331/2017-09-27_18.29.28.png)
+
+### プレミアム牛めし
+
+- `rabbit_stew` を上書きしているので[ウサギシチュー](https://minecraft-ja.gamepedia.com/%E3%82%A6%E3%82%B5%E3%82%AE%E3%82%B7%E3%83%81%E3%83%A5%E3%83%BC)を作ることはできません。
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/560/241/original/95343bc6a1679c20.jpeg)
