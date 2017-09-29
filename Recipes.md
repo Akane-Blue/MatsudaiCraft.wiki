@@ -18,4 +18,4 @@
 
 - `rabbit_stew` を上書きしているので[ウサギシチュー](https://minecraft-ja.gamepedia.com/%E3%82%A6%E3%82%B5%E3%82%AE%E3%82%B7%E3%83%81%E3%83%A5%E3%83%BC)を作ることはできません。
 
-![](https://mstdn.maud.io/system/media_attachments/files/000/560/241/original/95343bc6a1679c20.jpeg)
+![](https://lindwurm.neocities.org/img/craft/wiki/premiamu.png)
