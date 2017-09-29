@@ -32,7 +32,7 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 
 前述のワールドの広さ限界のため、建築資材や金属などが枯渇する可能性があります。そのためこのサーバーでは資源ワールドを採用しています。
 
-後述のstargateプラグインによる [ゲート(186,110,191)](http://tachikawa.maud.io:8123/?worldname=world&mapname=flat&zoom=6&x=186&y=110&z=191) で資源ワールドに飛べます。このワールドは資源採集用なので一定期間ごとにリセットされます。
+後述のstargateプラグインによる [ゲート(183,110,192)](http://tachikawa.maud.io:8123/?worldname=world&mapname=flat&zoom=6&x=183&y=110&z=192) で資源ワールドに飛べます。このワールドは資源採集用なので一定期間ごとにリセットされます。
 
 ### 重さ対策
 
