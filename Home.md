@@ -15,12 +15,13 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 
 ### サーバー構成
 
-- Ubuntu 16.04.3 Server
-- メモリ割り当て: 8GB (システム: 16GB)
-- OpenJDK 8 JRE
-- [Spigot](https://www.spigotmc.org/) 1.12.2
+- CPU: Intel Core i5-3475S (4C/4T)
+- RAM割当: 8GB (システム: 16GB)
+- OS: Ubuntu 16.04.3 Server
+- Java: OpenJDK 8 JRE
+- Server: [Spigot](https://www.spigotmc.org/) 1.12.2
     - クライアント側はMod不要です
-- カスタムリソースパックあり
+- カスタムリソースパック: あり
 
 ### サーバー上の設定
 
