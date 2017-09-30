@@ -4,17 +4,21 @@
 
 ### 条件緩和用
 
-#### スライムボール
+#### [スライムボール](https://minecraft-ja.gamepedia.com/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%A0%E3%83%9C%E3%83%BC%E3%83%AB)
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968538350354432/2017-09-27_18.31.39.png)
 
-#### サドル
+#### [サドル](https://minecraft-ja.gamepedia.com/%E3%82%B5%E3%83%89%E3%83%AB)
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968556809486336/2017-09-27_18.29.03.png)
 
-#### 名札
+#### [名札](https://minecraft-ja.gamepedia.com/%E5%90%8D%E6%9C%AD)
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968557610467331/2017-09-27_18.29.28.png)
+
+#### [シーランタン](https://minecraft-ja.gamepedia.com/%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3)
+
+![](https://cdn.discordapp.com/attachments/282182205785112578/363767486136582144/2017-10-01_04.21.32.png)
 
 ### 入れ替えで登場
 
