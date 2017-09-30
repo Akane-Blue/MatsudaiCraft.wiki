@@ -2,25 +2,29 @@
 
 `RecipeManager` プラグインを導入しており、以下のカスタムレシピが利用可能です。
 
-### スライムボール
+### 条件緩和用
+
+#### スライムボール
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968538350354432/2017-09-27_18.31.39.png)
 
-### サドル
+#### サドル
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968556809486336/2017-09-27_18.29.03.png)
 
-### 名札
+#### 名札
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/362968557610467331/2017-09-27_18.29.28.png)
 
-### プレミアム牛めし
+### 入れ替えで登場
+
+#### プレミアム牛めし
 
 - `rabbit_stew` を上書きしているので[ウサギシチュー](https://minecraft-ja.gamepedia.com/%E3%82%A6%E3%82%B5%E3%82%AE%E3%82%B7%E3%83%81%E3%83%A5%E3%83%BC)を作ることはできません。
 
 ![](https://lindwurm.neocities.org/img/craft/wiki/premiamu.png)
 
-### corndog
+#### corndog
 
 - `bread` を上書きしているので[パン](https://minecraft-ja.gamepedia.com/%E3%83%91%E3%83%B3)を作ることはできません。
 
