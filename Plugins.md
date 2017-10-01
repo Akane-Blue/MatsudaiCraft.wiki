@@ -53,6 +53,8 @@ PCやスマートフォン上でサーバーの2D/3D地図が見られます。
 
 無関係なIPからの書き込みではIPアドレスを表示せず、プレイヤー名部分は `web-01` 等の表示になりました。
 
+マーカーのadd/delete/listの権限を全プレイヤーに割り当てました。 https://github.com/webbukkit/dynmap/wiki/Commands#markers を参考にして下さい。
+
 ### ImageOnMap
 
 > https://dev.bukkit.org/projects/imageonmap
