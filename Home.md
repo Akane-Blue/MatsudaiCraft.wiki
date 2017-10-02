@@ -1,3 +1,5 @@
+![](https://i.gyazo.com/43ba6276fdcd82ed722ed063393d16dc.png)
+
 ## このサーバーについて
 
 `ほた` が管理する、末代のための Minecraft マルチサーバー、 MatsudaiCraft です。
