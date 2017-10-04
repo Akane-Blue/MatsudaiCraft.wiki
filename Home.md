@@ -18,7 +18,7 @@ Mastodon での情報交換にはハッシュタグ [#MatsudaiCraft](https://mst
 ### サーバー構成
 
 - CPU: Intel Core i5-3475S (4C/4T)
-- RAM割当: 8GB (システム: 16GB)
+- RAM割当: 12GB (システム: 16GB)
 - OS: Ubuntu 16.04.3 Server
 - Java: OpenJDK 8 JRE
 - Server: [Spigot](https://www.spigotmc.org/) 1.12.2
