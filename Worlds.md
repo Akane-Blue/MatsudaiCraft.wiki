@@ -9,6 +9,13 @@ world に設置された、`stargate` プラグインによる [ゲート(183,11
 | 地形破壊 | :x: | :o: | :o: |
 
 
+### 共通: マップの範囲限界について
+
+マップがあまりにも広範に広げられ、サーバーが重くなることを防ぐため、`/worldborder` コマンドによって初期スポーン地点から直径10000ブロックまでに制限されています。
+
+> 詳細: [World border – Official Minecraft Wiki](https://minecraft.gamepedia.com/World_border)
+
+
 ## 立川 (`world`)
 
 - デフォルトのワールドです。
@@ -20,12 +27,6 @@ world に設置された、`stargate` プラグインによる [ゲート(183,11
 - **メインワールドのみ** 地形破壊がOFFになっています。
     - [クリーパー](https://minecraft-ja.gamepedia.com/%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC)はあなたを倒すことしかできません。
 - 初期スポーン地点周辺は保護されているため編集できません。
-
-### マップの範囲限界について
-
-マップがあまりにも広範に広げられ、サーバーが重くなることを防ぐため、`/worldborder` コマンドによって初期スポーン地点から直径10000ブロックまでに制限されています。
-
-> 詳細: [World border – Official Minecraft Wiki](https://minecraft.gamepedia.com/World_border)
 
 
 ## 資源ワールド (`SHIGENxx`)
