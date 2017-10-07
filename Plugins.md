@@ -133,7 +133,8 @@ PCやスマートフォン上でサーバーの2D/3D地図が見られます。
 
 > https://www.spigotmc.org/resources/traincarts.39592/  
 > https://minecraft.gamepedia.com/Custom_servers/Bukkit/TrainCarts  
-> https://github.com/bergerhealer/TrainCarts/wiki
+> https://github.com/bergerhealer/TrainCarts/wiki  
+> http://wiki.eximradar.jp/index.php?TrainCarts%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88
 
 トロッコの機能を拡張したりします。
 
