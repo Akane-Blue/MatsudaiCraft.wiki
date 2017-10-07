@@ -129,6 +129,14 @@ PCやスマートフォン上でサーバーの2D/3D地図が見られます。
 
 他のプレイヤーの頭が手に入る権限は本人の気分を害さないために用意していません。
 
+### TrainCarts
+
+> https://www.spigotmc.org/resources/traincarts.39592/  
+> https://minecraft.gamepedia.com/Custom_servers/Bukkit/TrainCarts  
+> https://github.com/bergerhealer/TrainCarts/wiki
+
+トロッコの機能を拡張したりします。
+
 ### その他
 
-その他プラグイン導入希望があれば `hota_` か `coelacanth0715` までどうぞ。
+その他プラグイン導入希望があれば拠点横の要望掲示板、もしくは直接 `hota_` か `coelacanth0715` までどうぞ。
