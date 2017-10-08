@@ -138,6 +138,12 @@ PCやスマートフォン上でサーバーの2D/3D地図が見られます。
 
 トロッコの機能を拡張したりします。
 
+### ElytraBooster
+
+> http://forum.minecraftuser.jp/viewtopic.php?t=30388
+
+特定のアイテム（このサーバーでは[火打ち石](https://minecraft-ja.gamepedia.com/%E7%81%AB%E6%89%93%E7%9F%B3)）を使用することでエリトラ装備時に加速/滑空ができるようになります。
+
 ### その他
 
 その他プラグイン導入希望があれば拠点横の要望掲示板、もしくは直接 `hota_` か `coelacanth0715` までどうぞ。
