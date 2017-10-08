@@ -1,7 +1,5 @@
 ![](https://i.gyazo.com/43ba6276fdcd82ed722ed063393d16dc.png)
 
-![](http://tt0.link/minecraft/others/servercheck/img/default.php?ip=tachikawa.maud.io&port=25565)
-
 ## このサーバーについて
 
 `ほた` が管理する、末代のための Minecraft マルチサーバー、 MatsudaiCraft です。
