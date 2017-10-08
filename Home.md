@@ -1,5 +1,7 @@
 ![](https://i.gyazo.com/43ba6276fdcd82ed722ed063393d16dc.png)
 
+> 注意: 毎日15時に定期再起動が走ります。
+
 ## このサーバーについて
 
 `ほた` が管理する、末代のための Minecraft マルチサーバー、 MatsudaiCraft です。
