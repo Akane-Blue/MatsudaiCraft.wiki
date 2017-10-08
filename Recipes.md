@@ -20,6 +20,16 @@
 
 ![](https://cdn.discordapp.com/attachments/282182205785112578/363767486136582144/2017-10-01_04.21.32.png)
 
+#### [エリトラ](https://minecraft-ja.gamepedia.com/%E3%82%A8%E3%83%AA%E3%83%88%E3%83%A9)
+
+![](https://lindwurm.neocities.org/img/craft/wiki/elytra.png)
+
+- [火打ち石](https://minecraft-ja.gamepedia.com/%E7%81%AB%E6%89%93%E7%9F%B3) をブースターとして利用可能です。
+
+#### エリトラ修繕
+
+![](https://lindwurm.neocities.org/img/craft/wiki/elytra_fix.png)
+
 ### 入れ替えで登場
 
 #### プレミアム牛めし
