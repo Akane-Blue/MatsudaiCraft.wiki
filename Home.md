@@ -4,12 +4,15 @@
 
 ## このサーバーについて
 
-`ほた` が管理する、末代のための Minecraft マルチサーバー、 MatsudaiCraft です。
+`ほた` が管理する、末代のためのホワイトリスト制 Minecraft マルチサーバー、 MatsudaiCraft です。
 
-サーバーアドレスは `tachikawa.maud.io` ですが、新たに参加したい場合は [ほた](https://mstdn.maud.io/@hota) にホワイトリストに登録してもらってください。
+新たに参加したい場合は [ほた](https://mstdn.maud.io/@hota) にプレイヤー名を伝え、ホワイトリストに登録してもらってください。
 
-> ![](https://lindwurm.neocities.org/img/craft/wiki/2017-10-15_21.58.59.png)  
-> 一部のレシピなどでサーバーリソースパックを使用しているので、有効にしておくのがおすすめです。
+サーバーアドレスは `tachikawa.maud.io:25565` です。
+
+> ![](https://lindwurm.neocities.org/img/craft/wiki/2017-10-16_20.44.44.png)  
+
+一部のレシピやイベントでサーバーリソースパックを使用しているので、有効にしておいてください。
 
 また、プラグインやシステム関係では [coelacanth0715](https://mstdn.maud.io/@coelacanth0715) (シーラカンスと読みます) がサポートしていますので、何かあれば ほた か coelacanth までどうぞ。
 
