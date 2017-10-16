@@ -8,9 +8,9 @@
 
 新たに参加したい場合は [ほた](https://mstdn.maud.io/@hota) にプレイヤー名を伝え、ホワイトリストに登録してもらってください。
 
-サーバーアドレスは `tachikawa.maud.io:25565` です。
+サーバーアドレスは `tachikawa.maud.io` です。
 
-> ![](https://lindwurm.neocities.org/img/craft/wiki/2017-10-16_20.44.44.png)  
+> ![](https://lindwurm.neocities.org/img/craft/wiki/2017-10-15_21.58.59.png)  
 
 一部のレシピやイベントでサーバーリソースパックを使用しているので、有効にしておいてください。
 
