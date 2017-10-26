@@ -144,6 +144,24 @@ PCやスマートフォン上でサーバーの2D/3D地図が見られます。
 
 特定のアイテム（このサーバーでは[火打ち石](https://minecraft-ja.gamepedia.com/%E7%81%AB%E6%89%93%E7%9F%B3)）を使用することでエリトラ装備時に加速/滑空ができるようになります。
 
+### FarmProtect
+
+> https://dev.bukkit.org/projects/farmprotect
+
+着地時に畑を踏み抜いて荒らすことがなくなりました。
+
+### EggCatcher
+
+> https://dev.bukkit.org/projects/eggcatcher
+
+MOBに卵を投げつけるとスポーンエッグになります。
+
+### NoMeltSnow
+
+> http://forum.minecraftuser.jp/viewtopic.php?t=4189
+
+雪が溶けなくなります。
+
 ### その他
 
 その他プラグイン導入希望があれば拠点横の要望掲示板、もしくは直接 `hota_` か `coelacanth0715` までどうぞ。
