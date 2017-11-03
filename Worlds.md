@@ -2,7 +2,7 @@
 
 world に設置された、`stargate` プラグインによる [ゲート(183,110,192)](http://tachikawa.maud.io:8123/?worldname=world&mapname=flat&zoom=6&x=183&y=110&z=192) から各ワールドに飛ぶことができます。
 
-|  | 立川 | 資源 | がちかわ |
+|  | メイン | 資源 | がちかわ |
 |---:|:---:|:---:|:---:|
 | インベントリ保護 | :o: | :o: | :x: |
 | 延焼 | :x: | :o: | :o: |
@@ -16,7 +16,7 @@ world に設置された、`stargate` プラグインによる [ゲート(183,11
 > 詳細: [World border – Official Minecraft Wiki](https://minecraft.gamepedia.com/World_border)
 
 
-## 立川 (`world`)
+## メイン (`world`)
 
 - デフォルトのワールドです。
 
