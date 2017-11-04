@@ -30,6 +30,15 @@
 
 ![](https://lindwurm.neocities.org/img/craft/wiki/elytra_fix.png)
 
+#### 火薬
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/735/169/original/0130ed6bac427e8b.png)
+![](https://mstdn.maud.io/system/media_attachments/files/000/735/170/original/18eeeb4b99d2b705.png)
+
+#### ガストの涙
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/735/171/original/9121fcd8ba410ae6.png)
+
 ### 入れ替えで登場
 
 #### プレミアム牛めし
