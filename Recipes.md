@@ -32,8 +32,11 @@
 
 #### [火薬](https://minecraft-ja.gamepedia.com/%E7%81%AB%E8%96%AC)
 
-![](https://mstdn.maud.io/system/media_attachments/files/000/735/169/original/0130ed6bac427e8b.png)
-![](https://mstdn.maud.io/system/media_attachments/files/000/735/170/original/18eeeb4b99d2b705.png)
+![](https://lindwurm.neocities.org/img/craft/wiki/powder.jpg)
+
+![](https://lindwurm.neocities.org/img/craft/wiki/powder2.jpg)
+
+- 石炭の代わりに木炭も使用できます。
 
 #### [ガストの涙](https://minecraft-ja.gamepedia.com/%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E6%B6%99)
 
