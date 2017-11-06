@@ -6,7 +6,7 @@
 
 ## 倉野川新都心の公共施設
 
-![](https://lindwurm.neocities.org/img/craft/wiki/2017-11-04_10.23.37.png)
+![](https://lindwurm.neocities.org/img/craft/wiki/2017-11-06_00.47.03.png)
 
 ### IKEA (超大型共有倉庫)
 
